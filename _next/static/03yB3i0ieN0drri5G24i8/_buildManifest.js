@@ -9,7 +9,7 @@ self.__BUILD_MANIFEST = {
     "static/chunks/3cwy2lryuyx9n.js"
   ],
   "/about": [
-    "static/chunks/3qqlwk3mkxg7f.js"
+    "static/chunks/3rkv1akqup5tl.js"
   ],
   "/archive": [
     "static/chunks/16pdndkcx4fge.js"
