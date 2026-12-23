@@ -41,4 +41,4 @@ User-agent: *
 Disallow: /api/
 Disallow: /trackvisitor
 
-Sitemap: https://sourav-devv.github.io/sitemap.xml
+Sitemap: https://itsme-sourav.github.io/sitemap.xml

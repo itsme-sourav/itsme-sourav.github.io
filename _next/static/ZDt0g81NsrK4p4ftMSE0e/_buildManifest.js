@@ -1,6 +1,6 @@
 self.__BUILD_MANIFEST = {
   "/": [
-    "static/chunks/3n_lmnrenmzw0.js"
+    "static/chunks/06zv3z_4rj7vw.js"
   ],
   "/404": [
     "static/chunks/2o2sahxrohije.js"
@@ -9,19 +9,19 @@ self.__BUILD_MANIFEST = {
     "static/chunks/3cwy2lryuyx9n.js"
   ],
   "/about": [
-    "static/chunks/3rkv1akqup5tl.js"
+    "static/chunks/2i1l4tzov2n7w.js"
   ],
   "/archive": [
-    "static/chunks/16pdndkcx4fge.js"
+    "static/chunks/18xmtpkxva0qs.js"
   ],
   "/blog/[id]": [
-    "static/chunks/127g-jdzozfto.js"
+    "static/chunks/2ac7bcbz8shd4.js"
   ],
   "/contact": [
-    "static/chunks/0xbxzrd6gnh_6.js"
+    "static/chunks/30wgd8qtr64-d.js"
   ],
   "/trackvisitor": [
-    "static/chunks/1pwnxyz87sc-s.js"
+    "static/chunks/26fzoa4v0kf3v.js"
   ],
   "__rewrites": {
     "afterFiles": [],
